@@ -1,0 +1,18 @@
+t1
+
+cd C:\Users\royal\OneDrive\Desktop\coe_internship_project\FUSE_SEP\backend
+
+.\.venv\Scripts\Activate.ps1
+
+python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+
+t2
+
+cd C:\Users\royal\OneDrive\Desktop\coe_internship_project\FUSE_SEP
+
+npm run dev
+
+t3
+
+Invoke-RestMethod http://127.0.0.1:8000/health | ConvertTo-Json -Depth 5
+
